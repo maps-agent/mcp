@@ -81,6 +81,12 @@ npx maps-agent --json search "How do I get more Google reviews for my local busi
 The CLI calls the same MCP server; `--json` prints the structured result for programs.
 Source: [cli/](cli/), npm: [`maps-agent`](https://www.npmjs.com/package/maps-agent), releases are published from this repository by GitHub Actions (npm trusted publishing).
 
+## Glama
+
+[![Maps Agent MCP server](https://glama.ai/mcp/servers/maps-agent/mcp/badges/score.svg)](https://glama.ai/mcp/servers/maps-agent/mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/maps-agent/mcp) you can browse the tools, check the quality score and try the server online in the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## Package formats
 
 | Client | File |
