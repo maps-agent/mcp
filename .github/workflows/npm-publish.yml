@@ -9,12 +9,14 @@
 # repository `mcp`, workflow `npm-publish.yml`, environment `npm`. Then Publishing access -> "Require two-factor
 # authentication and disallow tokens". No npm token exists anywhere after that.
 #
-# Release: raise `version` in cli/package.json, push the tag `cli-v<version>`.
+# Release: raise `version` in cli/package.json, push the tag `cli-v<version>` (or run the workflow by hand on main).
 name: Publish maps-agent to npm
 
 on:
   push:
     tags: ["cli-v*"]
+  # Manual run publishes the version in cli/package.json on the chosen ref; npm refuses a version it already has.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -34,6 +36,7 @@ jobs:
           node-version: 24
           registry-url: https://registry.npmjs.org
       - name: The tag names the version in package.json
+        if: github.event_name == 'push'
         run: test "cli-v$(node -p 'require("./package.json").version')" = "$GITHUB_REF_NAME"
       - run: npm install -g npm@11
       - run: node --test
