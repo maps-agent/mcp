@@ -31,6 +31,10 @@
 - Сайт отдаёт навыки для Skills Hub агента Hermes: `/.well-known/skills/index.json` и `/.well-known/skills/<имя>/SKILL.md` (те же файлы, что в плагине).
 - `/.well-known/glama.json` - файл сопровождающих каталога Glama; сама заявка - вход на glama.ai, файл в корне репо `maps-agent/mcp` (страница вендора).
 
+## Правка 1.4.0 · 2026-12-02
+
+- `list_articles` и `get_research` без `ref` отдают по умолчанию 8 строк с `total`, `offset` и подсказкой "Pass offset N for more"; `limit` (до 100) и `offset` открывают остальное. Прогон 02.12: `get_research` без `ref` отдал все 56 исследований разом, 46 087 знаков при потолке 8 000 по умолчанию (§3.1 правило 7).
+
 ## 1.0.0
 
 - Remote MCP server `https://maps-agent.com/mcp`: `search_knowledge`, `get_article`, `list_articles`, `define_term`, `get_research`.

@@ -1,0 +1,15 @@
+{
+  "name": "maps-agent",
+  "version": "1.4.0",
+  "description": "Read Maps Agent's Google Maps and Google Business Profile knowledge from your terminal",
+  "keywords": ["google-maps", "google-business-profile", "local-seo", "mcp", "cli"],
+  "license": "MIT",
+  "type": "module",
+  "bin": { "maps-agent": "maps-agent.mjs" },
+  "files": ["maps-agent.mjs", "README.md"],
+  "engines": { "node": ">=20" },
+  "homepage": "https://maps-agent.com/agents",
+  "repository": { "type": "git", "url": "git+https://github.com/maps-agent/mcp.git", "directory": "cli" },
+  "scripts": { "test": "node --test" },
+  "publishConfig": { "access": "public" }
+}
