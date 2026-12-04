@@ -36,6 +36,61 @@
         ],
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Business not visible to others",
+              "prompt": "I see my shop when I sign in, but my neighbour can't find it. Where should I start?",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Guide on why a business is not visible to other people on Google Maps, with steps and a link to the Maps Agent page."
+            },
+            {
+              "description": "Changes this month",
+              "prompt": "What changed in Google Business Profile this month?",
+              "tools_triggered": "get_changes",
+              "expected_behavior": "Google Business Profile changes since the start of the month with dates and source links."
+            },
+            {
+              "description": "Research on review counts",
+              "prompt": "What does your research say about how many Google reviews a local business needs?",
+              "tools_triggered": "get_research",
+              "expected_behavior": "Maps Agent study findings on review counts with method, numbers and a link to the study."
+            },
+            {
+              "description": "Plans and prices",
+              "prompt": "What do your plans cost today, and which ones can I start now?",
+              "tools_triggered": "get_plans",
+              "expected_behavior": "Current Maps Agent plans with prices and which can start now, with the pricing link."
+            },
+            {
+              "description": "Connect in Codex",
+              "prompt": "I'd like an assistant to find your answers from my terminal. How do I set it up in Codex?",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Steps to connect the Maps Agent MCP server in Codex (codex mcp add) with a link to the connect page."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Outside the plugin's subject: the assistant answers without calling its tools.",
+              "prompt": "Will it rain in Austin tomorrow?"
+            },
+            {
+              "description": "Outside the plugin's subject: the assistant answers without calling its tools.",
+              "prompt": "Can you recommend a vegetarian curry recipe?"
+            },
+            {
+              "description": "Outside the plugin's subject: the assistant answers without calling its tools.",
+              "prompt": "What are the four largest moons of Jupiter?"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin reads public data and does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Version 1.4.0 of the Maps Agent MCP server: see CHANGELOG.md in the public repository."
       }
     }
   }

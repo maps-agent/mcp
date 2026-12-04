@@ -1,6 +1,6 @@
 {
   "name": "maps-agent",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Read Maps Agent's Google Maps and Google Business Profile knowledge from your terminal",
   "keywords": ["google-maps", "google-business-profile", "local-seo", "mcp", "cli"],
   "license": "MIT",
